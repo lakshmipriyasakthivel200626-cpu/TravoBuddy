@@ -1,0 +1,14 @@
+{
+  "name": "travobuddy-root",
+  "version": "1.0.0",
+  "description": "TravoBuddy - Full Stack Trip Planner & Budget Tracker",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm run start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
